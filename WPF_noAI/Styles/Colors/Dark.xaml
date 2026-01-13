@@ -1,0 +1,45 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Основные фоны -->
+    <SolidColorBrush x:Key="PrimaryBackgroundBrush" Color="#2A3C46"/>
+    <!-- Основные панели, карточки -->
+    <SolidColorBrush x:Key="SecondaryBackgroundBrush" Color="#1E2A32"/>
+    <!-- Фон окна приложения -->
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#324650"/>
+    <!-- Поля ввода -->
+
+    <!-- Цвета текста -->
+    <SolidColorBrush x:Key="HeaderTextBrush" Color="#D6F4FF"/>
+    <!-- Заголовки и подписи -->
+    <SolidColorBrush x:Key="TextColor" Color="#E4E8EB"/>
+    <!-- Основной текст -->
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#A1B4BF"/>
+    <!-- Вторичный текст -->
+
+    <!-- Акцентные цвета -->
+    <SolidColorBrush x:Key="AccentColor" Color="#33B8B1"/>
+    <!-- Основные кнопки -->
+    <SolidColorBrush x:Key="SecondaryAccentColor" Color="#4FC3C7"/>
+    <!-- Акцент (голубой) -->
+    <SolidColorBrush x:Key="ColorAddBtn" Color="#33B8B1"/>
+    <!-- Кнопка добавления -->
+    <SolidColorBrush x:Key="ColorDellBtn" Color="#E65A4F"/>
+    <!-- Опасные кнопки -->
+
+    <!-- Границы -->
+    <SolidColorBrush x:Key="BorderBrush" Color="#3C4D55"/>
+
+    <!-- Валидация -->
+    <SolidColorBrush x:Key="ErrorColor" Color="#FFB3B3"/>
+    <SolidColorBrush x:Key="SuccessColor" Color="#107C10"/>
+    <SolidColorBrush x:Key="WarningColor" Color="#FFB900"/>
+    <SolidColorBrush x:Key="ErrorBackgroundBrush" Color="#3B1E1E"/>
+
+    <!-- Состояния кнопок -->
+    <SolidColorBrush x:Key="AccentColorHover" Color="#4FC3C7"/>
+    <SolidColorBrush x:Key="ColorAddBtnHover" Color="#4FC3C7"/>
+    <SolidColorBrush x:Key="ColorDellBtnHover" Color="#F07065"/>
+    <SolidColorBrush x:Key="ButtonPressed" Color="#2BA39C"/>
+
+</ResourceDictionary>

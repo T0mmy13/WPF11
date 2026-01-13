@@ -1,0 +1,83 @@
+﻿<Page x:Class="WPF_noAI.Pages.PatientFormPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WPF_noAI.Pages"
+      xmlns:validators="clr-namespace:WPF_noAI.ValidationRules"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      xmlns:converters="clr-namespace:WPF_noAI.Converters"
+      mc:Ignorable="d" 
+      d:DesignHeight="500" d:DesignWidth="400"
+      Title="PatientFormPage">
+    <Grid>
+        <ScrollViewer>
+            <StackPanel>
+                <TextBlock Text="Данные пациента"/>
+
+                <TextBlock Text="Фамилия"/>
+                <TextBox x:Name="TBLName">
+                    <TextBox.Text>
+                        <Binding Path="LastName" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <validators:LMNameValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock  Text="Имя"/>
+                <TextBox x:Name="TBName">
+                    <TextBox.Text>
+                        <Binding Path="Name" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <validators:LMNameValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Отчество" />
+                <TextBox x:Name="TBMName">
+                    <TextBox.Text>
+                        <Binding Path="MiddleName" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <validators:LMNameValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Дата рождения" />
+                <TextBox x:Name="TBBirthday">
+                    <TextBox.Text>
+                        <Binding Path="Birthday" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <validators:DateValidationRule/>
+                            </Binding.ValidationRules>
+                            <Binding.Converter>
+                                <converters:DateConverter/>
+                            </Binding.Converter>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Номер телефона" />
+                <TextBox x:Name="TBPhoneNumber">
+                    <TextBox.Text>
+                        <Binding Path="PhoneNumber" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <validators:PhoneNumberValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <StackPanel>
+                    <Button Content="Сохранить" Click="save"/>
+                    <Button Content="Назад" Click="back"/>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

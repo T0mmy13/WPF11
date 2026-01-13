@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Projects\\WPF_noAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\styles\\colors\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\styles\\colors\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\styles\\colors\\white.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\styles\\colors\\white.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\pages\\apointmenthistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\pages\\apointmenthistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\pages\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\pages\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\pages\\apointmentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\pages\\apointmentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\pages\\patientformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\pages\\patientformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\pages\\patientformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\pages\\patientformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\classes\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\classes\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\validationrules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\validationrules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|e:\\projects\\wpf_noai\\wpf_noai\\dateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF2CBE3-BF8D-E284-7F0E-56D09B3F7613}|WPF_noAI\\WPF_noAI.csproj|solutionrelative:wpf_noai\\dateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dark.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Styles\\Colors\\Dark.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Styles\\Colors\\Dark.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Styles\\Colors\\Dark.xaml",
+              "RelativeToolTip": "WPF_noAI\\Styles\\Colors\\Dark.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:35:57.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "White.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Styles\\Colors\\White.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Styles\\Colors\\White.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Styles\\Colors\\White.xaml",
+              "RelativeToolTip": "WPF_noAI\\Styles\\Colors\\White.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:34:39.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApointmentHistoryPage.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\ApointmentHistoryPage.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Pages\\ApointmentHistoryPage.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\ApointmentHistoryPage.xaml",
+              "RelativeToolTip": "WPF_noAI\\Pages\\ApointmentHistoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:31:35.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenu.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\MainMenu.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Pages\\MainMenu.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\MainMenu.xaml",
+              "RelativeToolTip": "WPF_noAI\\Pages\\MainMenu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:30:47.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApointmentFormPage.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\ApointmentFormPage.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Pages\\ApointmentFormPage.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\ApointmentFormPage.xaml",
+              "RelativeToolTip": "WPF_noAI\\Pages\\ApointmentFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:30:38.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientFormPage.xaml.cs",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\PatientFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_noAI\\Pages\\PatientFormPage.xaml.cs",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\PatientFormPage.xaml.cs",
+              "RelativeToolTip": "WPF_noAI\\Pages\\PatientFormPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:30:25.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PatientFormPage.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\PatientFormPage.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\Pages\\PatientFormPage.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Pages\\PatientFormPage.xaml",
+              "RelativeToolTip": "WPF_noAI\\Pages\\PatientFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:30:06.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Classes\\Patient.cs",
+              "RelativeDocumentMoniker": "WPF_noAI\\Classes\\Patient.cs",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\Classes\\Patient.cs",
+              "RelativeToolTip": "WPF_noAI\\Classes\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:30:04.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\App.xaml",
+              "RelativeDocumentMoniker": "WPF_noAI\\App.xaml",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\App.xaml",
+              "RelativeToolTip": "WPF_noAI\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T04:29:04.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DateValidationRule.cs",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\ValidationRules\\DateValidationRule.cs",
+              "RelativeDocumentMoniker": "WPF_noAI\\ValidationRules\\DateValidationRule.cs",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\ValidationRules\\DateValidationRule.cs",
+              "RelativeToolTip": "WPF_noAI\\ValidationRules\\DateValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:28:42.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DateConverter.cs",
+              "DocumentMoniker": "E:\\Projects\\WPF_noAI\\WPF_noAI\\DateConverter.cs",
+              "RelativeDocumentMoniker": "WPF_noAI\\DateConverter.cs",
+              "ToolTip": "E:\\Projects\\WPF_noAI\\WPF_noAI\\DateConverter.cs",
+              "RelativeToolTip": "WPF_noAI\\DateConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:28:20.905Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

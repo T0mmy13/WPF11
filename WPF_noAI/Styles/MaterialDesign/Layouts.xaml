@@ -1,0 +1,26 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Стили для layout компонентов -->
+
+    <Style x:Key="MedicalCard" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource PrimaryBackgroundBrush}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="Padding" Value="16"/>
+        <Setter Property="Margin" Value="0,0,0,12"/>
+    </Style>
+
+    <Style x:Key="LoginFormBorder" TargetType="Border" BasedOn="{StaticResource MedicalCard}">
+        <Setter Property="Width" Value="320"/>
+        <Setter Property="Padding" Value="24"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <Style x:Key="DoctorInfoBorder" TargetType="Border" BasedOn="{StaticResource MedicalCard}">
+        <Setter Property="Margin" Value="0,0,10,10"/>
+    </Style>
+
+</ResourceDictionary>
